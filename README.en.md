@@ -57,7 +57,7 @@ adrian:
 | [**Caro Restrepo Nails**](https://caro-restrepo-nails.netlify.app)<br><sub>In production</sub> | The agenda of the spa lived on paper. Now clients book from their phones and Caro manages it all in one panel.<br><sub>TypeScript, Astro, React, Express, Drizzle, PostgreSQL</sub> |
 | **La Tienda de los Retazos**<br><sub>In use</sub> | Every supplier invoice was copied by hand into three spreadsheets. Now a process reads them from the email and records them twice a day.<br><sub>JavaScript, Google Apps Script, Gmail, Google Sheets</sub> |
 | [**Santi Watches**](https://santi-watches.vercel.app)<br><sub>Demo online</sub> | A showcase of high-end watches with an administration panel, a safe session and 40 automated tests.<br><sub>JavaScript, GSAP, Node.js, Express, SQLite</sub> |
-| [**Parking Lot**](https://github.com/4DR14N-DEV/backend-parking-project)<br><sub>Degree project, in a team</sub> | Entries, spaces and incidents of a car park, with three roles, ten reports and plate restrictions.<br><sub>Node.js, Express, MySQL, Swagger, Jest</sub> |
+| [**Parking Lot**](https://github.com/4DR14N-DEV/backend-parking-project)<br><sub>Degree project</sub> | Entries, spaces and incidents of a car park, with three roles, ten reports and plate restrictions.<br><sub>Node.js, Express, MySQL, Swagger, Jest</sub> |
 
 ## Tech Stack
 

@@ -57,7 +57,7 @@ adrian:
 | [**Caro Restrepo Nails**](https://caro-restrepo-nails.netlify.app)<br><sub>En producción</sub> | La agenda del spa vivía en papel. Ahora las clientas reservan desde el celular y Caro maneja todo desde su propio panel.<br><sub>TypeScript, Astro, React, Express, Drizzle, PostgreSQL</sub> |
 | **La Tienda de los Retazos**<br><sub>En uso</sub> | Cada factura de proveedor se copiaba a mano en tres hojas de cálculo. Ahora un proceso las lee del correo y las registra dos veces al día.<br><sub>JavaScript, Google Apps Script, Gmail, Google Sheets</sub> |
 | [**Santi Watches**](https://santi-watches.vercel.app)<br><sub>Demo en línea</sub> | Vitrina de relojes de alta gama con panel de administración, sesión segura y 40 pruebas automáticas.<br><sub>JavaScript, GSAP, Node.js, Express, SQLite</sub> |
-| [**Parking Lot**](https://github.com/4DR14N-DEV/backend-parking-project)<br><sub>Proyecto de grado, en equipo</sub> | Ingresos, celdas e incidencias de un parqueadero, con tres roles, diez reportes y pico y placa.<br><sub>Node.js, Express, MySQL, Swagger, Jest</sub> |
+| [**Parking Lot**](https://github.com/4DR14N-DEV/backend-parking-project)<br><sub>Proyecto de grado</sub> | Ingresos, celdas e incidencias de un parqueadero, con tres roles, diez reportes y pico y placa.<br><sub>Node.js, Express, MySQL, Swagger, Jest</sub> |
 
 ## Tech Stack
 
