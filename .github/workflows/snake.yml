@@ -13,8 +13,8 @@ jobs:
         with:
           github_user_name: 4DR14N-DEV
           outputs: |
-            dist/github-contribution-snake.svg
-            dist/github-contribution-snake-dark.svg?palette=github-dark
+            dist/github-contribution-snake.svg?color_snake=#43109c&color_dots=#dbe6f7,#b9c9ff,#8ea2ff,#7a4bdc,#5a22b8
+            dist/github-contribution-snake-dark.svg?color_snake=#cfa8ff&color_dots=#1b2242,#3a2a6e,#5b34b5,#7d3df0,#b98bff
 
       - uses: crazy-max/ghaction-github-pages@v3
         with:

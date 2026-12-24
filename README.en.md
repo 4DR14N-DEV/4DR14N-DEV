@@ -1,109 +1,120 @@
-<a href="https://adrianrestrepo.com/en/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/sculpture-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/sculpture-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/sculpture-dark.webp"><img src="assets/sculpture-light.webp" alt="Adrian Restrepo, Software Developer. A sculpture of the author’s face that turns, fibre by fibre, into a steel android, and back." width="100%"></picture></a>
+<p align="center">
+<a href="https://adrianrestrepo.com/en/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/sculpture-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sculpture-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sculpture-dark.webp">
+  <img src="assets/sculpture-light.webp" alt="4DR14N-DEV, Software Developer. A sculpture of Adrian’s face that turns, fibre by fibre, into a steel android, and back." width="100%">
+</picture>
+</a>
+</p>
 
-<p align="right"><a href="README.md">Español</a> · English</p>
+<p align="center">
+  <a href="https://adrianrestrepo.com/en/"><img src="assets/button-site.png" alt="adrianrestrepo.com" height="40"></a>
+  <a href="https://www.linkedin.com/in/adrian-yesid-restrepo"><img src="assets/button-linkedin.png" alt="LinkedIn" height="40"></a>
+  <a href="https://wa.me/573503650525"><img src="assets/button-whatsapp.png" alt="WhatsApp" height="40"></a>
+  <a href="mailto:adrianrpo23@gmail.com"><img src="assets/button-gmail.png" alt="Gmail" height="40"></a>
+  <a href="https://x.com/4DR14NDEV"><img src="assets/button-x.png" alt="X" height="40"></a>
+  <a href="https://www.instagram.com/adrianrestrepo14/"><img src="assets/button-instagram.png" alt="Instagram" height="40"></a>
+</p>
 
-I design, build and take to production **custom software**, with a team of AI agents under my judgment. I develop with Drupal and PHP at [e-BFactory](https://ebfactory.com/), in Medellín, Colombia.
+<p align="center"><a href="README.md">Español</a> · English</p>
 
-<a href="https://adrianrestrepo.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.png"><img src="assets/site-light.png" alt="adrianrestrepo.com" height="46"></picture></a>
-<a href="https://wa.me/573503650525"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/whatsapp-dark.png"><img src="assets/whatsapp-light.png" alt="WhatsApp" height="46"></picture></a>
-<a href="mailto:adrianrpo23@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.png"><img src="assets/mail-light.png" alt="E-mail" height="46"></picture></a>
-<a href="https://www.linkedin.com/in/adrian-yesid-restrepo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png"><img src="assets/linkedin-light.png" alt="LinkedIn" height="46"></picture></a>
-<a href="https://x.com/4DR14NDEV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/x-dark.png"><img src="assets/x-light.png" alt="X" height="46"></picture></a>
-<a href="https://www.instagram.com/adrianrestrepo14/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.png"><img src="assets/instagram-light.png" alt="Instagram" height="46"></picture></a>
+## About Me
 
-## Projects
+I am **Adrian Restrepo**, a Software Developer in Medellín, Colombia. I design, build and take to production **custom software**, from the first meeting to the system in use. **Drupal and PHP** are my day to day at [e-BFactory](https://ebfactory.com/); on my own I create products with **TypeScript** and **Node.js**, and lead a team of **AI agents** under my judgment.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://caro-restrepo-nails.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caro-dark.webp"><img src="assets/caro-light.webp" alt="Home page of Caro Restrepo Nails, with buttons to book an appointment and see the services." width="100%"></picture></a>
-<h3><a href="https://caro-restrepo-nails.netlify.app">Caro Restrepo Nails</a></h3>
-<p><strong>Web app for bookings. In production.</strong><br>The agenda of the spa lived on paper. Now clients book from their phones and Caro manages it all in one panel.</p>
-<p><sub>TypeScript, Astro, React, Tailwind CSS, GSAP, Node.js, Express, Drizzle, PostgreSQL</sub></p>
-</td>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/retazos-dark.webp"><img src="assets/retazos-light.webp" alt="Spreadsheet with sample invoices and the Invoices menu open." width="100%"></picture>
-<h3>La Tienda de los Retazos</h3>
-<p><strong>Process automation. In use.</strong><br>Every supplier invoice was copied by hand into three spreadsheets. Now a process reads the ones that arrive by email and records them twice a day.</p>
-<p><sub>JavaScript, Google Apps Script, Gmail, Google Sheets</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://santi-watches.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/santi-dark.webp"><img src="assets/santi-light.webp" alt="Home page of Santi Watches, in Spanish: the movement of a watch and a headline about time." width="100%"></picture></a>
-<h3><a href="https://santi-watches.vercel.app">Santi Watches</a></h3>
-<p><strong>Web catalogue with a panel. Demo online.</strong><br>A showcase of high-end watches, with a panel to manage pieces, prices and availability. The client did not go on with the project; the demo is still online.</p>
-<p><sub>JavaScript, GSAP, Node.js, Express, SQLite</sub></p>
-</td>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parking-dark.webp"><img src="assets/parking-light.webp" alt="Map of parking spaces, in Spanish, with free spaces in green and taken ones in red." width="100%"></picture>
-<h3>Parking Lot</h3>
-<p><strong>Management system. Degree project, in a team.</strong><br>To know who comes in, where they park and whose plate is restricted that day: three roles and ten reports to track entries, spaces and incidents.</p>
-<p><sub>JavaScript, Node.js, Express, MySQL, Swagger</sub></p>
-</td>
-</tr>
-</table>
+```yaml
+adrian:
+  role:        Software Developer, full stack
+  day_to_day:  [Drupal, PHP, Drush, DDEV, Storybook]
+  products:    [TypeScript, Astro, React, Node.js, PostgreSQL]
+  method:      Organic Driven Development, with AI agents
+  next:        Custom RAG
+  based_in:    Medellín, Colombia
+```
 
-## This is how it looks inside
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/path-en-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/path-en-light-narrow.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/path-en-dark-wide.webp">
+  <img src="assets/path-en-light-wide.webp" alt="The path. August 2025: my first repository. April 2026: degree project at SENA, in a team. November 2026: my first system in production, with real clients. Today: Drupal and PHP at e-BFactory, and products of my own. Next: custom RAG." width="100%">
+</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/layers-en-dark.webp"><img src="assets/layers-en-light.webp" alt="The sculpture open in four layers, one behind the other: interface, API, rules and data." width="100%"></picture>
+## Experience
 
-| Layer | What it takes care of |
+### Junior Developer at [e-BFactory](https://ebfactory.com/)
+
+- Development and maintenance of **Drupal** sites with **PHP**, from their configuration to their content.
+- Versioned configuration in **YAML**, and changes deployed with **Drush**.
+- Local environments with **DDEV** and **Fin** (Docksal).
+- Isolated, reusable interface components in **Storybook**.
+
+### Products of my own and for clients
+
+| Project | What it solves |
 | --- | --- |
-| **Interface** | What people touch: fast, clear and accessible.<br><sub>React, Astro, Tailwind CSS, GSAP, Three.js, Storybook</sub> |
-| **API** | What connects it all: clear, documented routes.<br><sub>Node.js, Express, Drupal, PHP, Swagger</sub> |
-| **Rules** | What must not fail: permissions, security and tests.<br><sub>TypeScript, Vitest</sub> |
-| **Data** | What must not be lost, protected by the database itself.<br><sub>PostgreSQL, MySQL, SQLite, Drizzle</sub> |
+| [**Caro Restrepo Nails**](https://caro-restrepo-nails.netlify.app)<br><sub>In production</sub> | The agenda of the spa lived on paper. Now clients book from their phones and Caro manages it all in one panel.<br><sub>TypeScript, Astro, React, Express, Drizzle, PostgreSQL</sub> |
+| **La Tienda de los Retazos**<br><sub>In use</sub> | Every supplier invoice was copied by hand into three spreadsheets. Now a process reads them from the email and records them twice a day.<br><sub>JavaScript, Google Apps Script, Gmail, Google Sheets</sub> |
+| [**Santi Watches**](https://santi-watches.vercel.app)<br><sub>Demo online</sub> | A showcase of high-end watches with an administration panel, a safe session and 40 automated tests.<br><sub>JavaScript, GSAP, Node.js, Express, SQLite</sub> |
+| [**Parking Lot**](https://github.com/4DR14N-DEV/backend-parking-project)<br><sub>Degree project, in a team</sub> | Entries, spaces and incidents of a car park, with three roles, ten reports and plate restrictions.<br><sub>Node.js, Express, MySQL, Swagger, Jest</sub> |
 
-## I lead a team of AI agents
+## Tech Stack
 
-> I bring the judgment. The machine, the speed.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-en-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/stack-en-light-narrow.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark-wide.webp">
+  <img src="assets/stack-en-light-wide.webp" alt="Tools: PHP, Drupal, Drush, DDEV, Node.js, Express, Swagger, Apps Script; TypeScript, JavaScript, React, Astro, Tailwind CSS, GSAP, Three.js, Storybook; PostgreSQL, MySQL, SQLite, MongoDB, Drizzle, Google Sheets; Git, GitHub Actions, Docker, Linux, Vitest, Jest, Postman, Cloudflare." width="100%">
+</picture>
 
-- **Harness.** It sets what each agent may touch, what it must consult and which tests it has to pass before it delivers.
-- **Memory.** It lasts between sessions: decisions, mistakes and agreements. Nobody starts from scratch.
-- **ODD.** Organic Driven Development: every task starts from a specification and closes with evidence.
-- **Approval.** Architecture, scope and deliveries go through me. Nothing is published without my approval.
+## Agentic AI Engineering
 
-## From my first repository to a system in production
+I lead a team of AI agents that explores, builds and verifies. **I bring the judgment; the machine, the speed.** Nothing is published without my approval.
 
-| When | What |
-| --- | --- |
-| **Aug&nbsp;2025** | I publish my first repository on GitHub. |
-| **Apr&nbsp;2026** | Degree project, in a team: a system with three roles and ten reports. Software Programming Technician, SENA (Colombia). |
-| **Nov&nbsp;2026** | My first system in production, with real clients who use it from their phones. |
-| **Today** | I develop with Drupal and PHP at [e-BFactory](https://ebfactory.com/), and create products and automations with my own team of agents. |
-| **Next** | Custom RAG: agents that answer with the documents and the data of each business. |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agents-en-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/agents-en-light-narrow.webp">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/agents-en-dark-wide-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/agents-en-light-wide-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agents-en-dark-wide.webp">
+  <img src="assets/agents-en-light-wide.webp" alt="How the team works: a specification reaches the orchestrator, which hands out small tasks to agents that explore, build and verify. Then there is a review of risk, resilience, readability and reliability, and at the end, my approval. All of it over a persistent memory and a harness of permissions and tests." width="100%">
+</picture>
 
-About 30 certifications, among them JavaScript Algorithms and Data Structures (freeCodeCamp) and Claude Code in Action (Anthropic).
+- **Method:** Organic Driven Development (ODD). Every task starts from a specification and closes with evidence, not with a "done".
+- **Tools:** Claude Code, Gentle AI, Engram for the memory, MCP servers and reusable skills.
+- **In practice:** this is how [adrianrestrepo.com](https://adrianrestrepo.com/en/) is made, with more than 250 automated tests that run on every change before it is published.
 
-<details>
-<summary>See some of them</summary>
-<br>
+## Education & Certifications
 
-| Certification | Platform | Year |
-| --- | --- | --- |
-| Claude Code in Action | Anthropic | 2025 |
-| JavaScript Algorithms and Data Structures | freeCodeCamp | 2026 |
-| Iniciación al Desarrollo con IA | BIG school | 2026 |
-| Fundamentos de Node.js | Platzi | 2025 |
-| React.js | Platzi | 2025 |
-| Introducción a MongoDB | Platzi | 2025 |
-| Fundamentos de JavaScript | Platzi | 2025 |
-| Fundamentos de CSS | Platzi | 2025 |
-| HTML | Platzi | 2025 |
-| Git y GitHub | Platzi | 2025 |
-| Prompt Engineering | Platzi | 2025 |
-| Herramientas IA para Developers | Platzi | 2025 |
-| Fundamentos ChatGPT | Platzi | 2025 |
-| Tips y Trucos IA | Platzi | 2025 |
-| Domina la IA con Gemini | Santander Open Academy | 2025 |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/courses-en-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/courses-en-light-narrow.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/courses-en-dark-wide.webp">
+  <img src="assets/courses-en-light-wide.webp" alt="Software Programming Technician, SENA (Colombia), graduate. Certifications: Claude Code in Action (Anthropic, 2025); Iniciación al Desarrollo con IA (BIG school, 2026); Prompt Engineering, Herramientas de IA para Developers, Fundamentos de ChatGPT, Tips y Trucos de IA (Platzi, 2025); Domina la IA con Gemini (Santander Open Academy, 2025); JavaScript Algorithms and Data Structures (freeCodeCamp, 2026); Fundamentos de Node.js, React.js, Introducción a MongoDB, Fundamentos de JavaScript, Fundamentos de CSS, HTML, Git y GitHub (Platzi, 2025)." width="100%">
+</picture>
 
-</details>
+There are about 30 in all. These are the ones I have uploaded; the rest are on their way.
 
-## Let’s talk. There is a person on the other side
+## GitHub Stats
 
-Tell me what takes your time or what you want to build. I will answer you myself.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-psi-eight-98.vercel.app/api?username=4DR14N-DEV&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;card_width=330&amp;locale=en&amp;custom_title=Activity%20on%20GitHub&amp;bg_color=0f1326&amp;title_color=cfa8ff&amp;icon_color=8ea2ff&amp;text_color=f4efe6&amp;border_color=2b3358&amp;border_radius=14"><img src="https://github-readme-stats-psi-eight-98.vercel.app/api?username=4DR14N-DEV&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;card_width=330&amp;locale=en&amp;custom_title=Activity%20on%20GitHub&amp;bg_color=dbe6f7&amp;title_color=43109c&amp;icon_color=23479e&amp;text_color=10183a&amp;border_color=a9c0e4&amp;border_radius=14" alt="Adrian’s activity on GitHub" height="170"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-psi-eight-98.vercel.app/api/top-langs/?username=4DR14N-DEV&amp;layout=compact&amp;langs_count=6&amp;custom_title=Languages%20I%20use%20the%20most&amp;bg_color=0f1326&amp;title_color=cfa8ff&amp;icon_color=8ea2ff&amp;text_color=f4efe6&amp;border_color=2b3358&amp;border_radius=14"><img src="https://github-readme-stats-psi-eight-98.vercel.app/api/top-langs/?username=4DR14N-DEV&amp;layout=compact&amp;langs_count=6&amp;custom_title=Languages%20I%20use%20the%20most&amp;bg_color=dbe6f7&amp;title_color=43109c&amp;icon_color=23479e&amp;text_color=10183a&amp;border_color=a9c0e4&amp;border_radius=14" alt="Languages that Adrian uses the most" height="170"></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=4DR14N-DEV&amp;locale=en&amp;border_radius=14&amp;background=0f1326&amp;border=2b3358&amp;stroke=2b3358&amp;ring=cfa8ff&amp;fire=cfa8ff&amp;currStreakLabel=cfa8ff&amp;currStreakNum=f4efe6&amp;sideNums=f4efe6&amp;sideLabels=f4efe6&amp;dates=a9b0c9"><img src="https://streak-stats.demolab.com/?user=4DR14N-DEV&amp;locale=en&amp;border_radius=14&amp;background=dbe6f7&amp;border=a9c0e4&amp;stroke=a9c0e4&amp;ring=43109c&amp;fire=43109c&amp;currStreakLabel=43109c&amp;currStreakNum=10183a&amp;sideNums=10183a&amp;sideLabels=10183a&amp;dates=47527a" alt="Contribution streak" width="660"></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake-dark.svg"><img src="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake.svg" alt="A snake goes over the calendar of contributions" width="100%"></picture>
+</p>
 
-<a href="https://wa.me/573503650525"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/whatsapp-dark.png"><img src="assets/whatsapp-light.png" alt="WhatsApp" height="46"></picture></a>
-<a href="mailto:adrianrpo23@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.png"><img src="assets/mail-light.png" alt="E-mail" height="46"></picture></a>
-<a href="https://adrianrestrepo.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.png"><img src="assets/site-light.png" alt="adrianrestrepo.com" height="46"></picture></a>
+## Let’s talk
+
+Tell me what takes your time or what you want to build. There is a person on the other side: I will answer you myself.
+
+<p align="center">
+  <a href="https://wa.me/573503650525"><img src="assets/button-whatsapp.png" alt="WhatsApp" height="40"></a>
+  <a href="mailto:adrianrpo23@gmail.com"><img src="assets/button-gmail.png" alt="Gmail" height="40"></a>
+  <a href="https://adrianrestrepo.com/en/"><img src="assets/button-site.png" alt="adrianrestrepo.com" height="40"></a>
+</p>
