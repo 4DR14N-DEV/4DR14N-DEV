@@ -1,320 +1,119 @@
-<!-- ╔══════════════════════════════════════════════════════════════════╗ -->
-<!-- ║  Adrian Yesid Restrepo — GitHub Profile README                 ║ -->
-<!-- ║  Junior Developer @ e-BFactory | Backend · Drupal · Agentic AI ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════╝ -->
+<p align="center">
+<a href="https://adrianrestrepo.com">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/sculpture-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sculpture-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sculpture-dark.webp">
+  <img src="assets/sculpture-light.webp" alt="4DR14N-DEV, Software Developer. Una escultura del rostro de Adrian que se convierte, fibra a fibra, en un androide de acero, y vuelve." width="100%">
+</picture>
+</a>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://adrianrestrepo.com"><img src="assets/button-site.png" alt="adrianrestrepo.com" height="40"></a>
+  <a href="https://www.linkedin.com/in/adrian-yesid-restrepo"><img src="assets/button-linkedin.png" alt="LinkedIn" height="40"></a>
+  <a href="https://wa.me/573503650525"><img src="assets/button-whatsapp.png" alt="WhatsApp" height="40"></a>
+  <a href="mailto:adrianrpo23@gmail.com"><img src="assets/button-gmail.png" alt="Gmail" height="40"></a>
+  <a href="https://x.com/4DR14NDEV"><img src="assets/button-x.png" alt="X" height="40"></a>
+  <a href="https://www.instagram.com/adrianrestrepo14/"><img src="assets/button-instagram.png" alt="Instagram" height="40"></a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0A4B5C,100:00E5FF&height=200&section=header&text=4DR14N-DEV&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Junior%20Developer%20%40%20e-BFactory&descSize=18&descAlignY=58&animation=fadeIn" alt="4DR14N-DEV" width="100%" />
+<p align="center">Español · <a href="README.en.md">English</a></p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=00E5FF&center=true&vCenter=true&width=520&lines=Backend-oriented+developer;Drupal+%C2%B7+PHP+%C2%B7+Node.js;Agentic+AI+%C2%B7+MCP+%C2%B7+Orchestration" alt="Typing SVG" />
+## About Me
 
-<br/>
-
-![Junior Developer](https://img.shields.io/badge/💼_Junior_Developer-e--BFactory-00E5FF?style=flat-square&labelColor=0D1117)
-![Medellín](https://img.shields.io/badge/📍-Medellín,_Colombia-8E75FF?style=flat-square&labelColor=0D1117)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrian-yesid-restrepo-8b9725382/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/4DR14N-DEV)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/adrianrestrepo14/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/4DR14N_DEV)
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: ABOUT ME                                                 -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 🧬 About Me
-
-**Junior Developer en [e-BFactory](https://ebfactory.com/)**, con enfoque en **backend** y desarrollo sobre **Drupal + PHP**. Participo en el ciclo completo de proyectos web: desarrollo, configuración, despliegue de cambios y administración de contenido.
-
-Complemento mi trabajo con **ingeniería agéntica**: integro agentes de IA, orquestadores y servidores **MCP** en el flujo de desarrollo para acelerar la entrega sin sacrificar calidad.
+Soy **Adrian Restrepo**, Software Developer. Diseño, construyo y pongo en producción **software a medida**, de la primera reunión al sistema en uso. **Drupal y PHP** son mi día a día en [e-BFactory](https://ebfactory.com/); por mi cuenta creo productos con **TypeScript** y **Node.js**, y dirijo un equipo de **agentes de IA** bajo mi criterio.
 
 ```yaml
-developer:
-  role:       Junior Developer @ e-BFactory
-  focus:      [Backend, Drupal, Agentic AI]
-  stack:      [PHP, Drupal, Node.js, MySQL]
-  location:   Medellín, Colombia
+adrian:
+  rol:        Software Developer, full stack
+  dia_a_dia:  [Drupal, PHP, Drush, DDEV, Storybook]
+  productos:  [TypeScript, Astro, React, Node.js, PostgreSQL]
+  metodo:     Organic Driven Development, con agentes de IA
+  sigue:      RAG a medida
+  base:       Medellín, Colombia
 ```
-
-- 🧱 **Drupal + PHP** — desarrollo y mantenimiento de sitios, configuración en **YAML** y administración de contenido
-- ⚙️ **Drush · DDEV · Fin** — gestión de entornos locales, configuración y operaciones de sitio desde CLI
-- 🤖 **Agentic workflows** — orquestación de agentes, sub-agentes y servidores **MCP** integrados al desarrollo
-- 🎨 **Storybook** — desarrollo de componentes de UI aislados y reutilizables
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: EXPERIENCE                                               -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 💼 Experience
-
-### Junior Developer — [e-BFactory](https://ebfactory.com/)
-
-<sub>Medellín, Colombia</sub>
-
-- Desarrollo y mantenimiento de proyectos **Drupal** con **PHP**
-- Gestión de configuración con archivos **YAML** y despliegue de cambios vía **Drush**
-- Operación de entornos locales con **DDEV** y **Fin**
-- Creación, estructuración y administración de contenido en Drupal
-- Desarrollo de componentes de UI con **Storybook**
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: TECH STACK                                               -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-**Backend & Data**
-
-<img src="https://skillicons.dev/icons?i=php,nodejs,express,js,mysql,mongodb&theme=dark" alt="Backend stack" />
-
-**Drupal Ecosystem**
-
-![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
-![Drush](https://img.shields.io/badge/Drush-0D1117?style=for-the-badge&logo=gnubash&logoColor=00E5FF)
-![DDEV](https://img.shields.io/badge/DDEV-02A8E2?style=for-the-badge&logo=docker&logoColor=white)
-![Fin](https://img.shields.io/badge/Fin_(Docksal)-2C3E50?style=for-the-badge&logo=docker&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-
-**Frontend & UI**
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="Frontend stack" />
-&nbsp;
-<img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" height="48" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,bash&theme=dark" alt="Tools" />
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: AGENTIC AI ENGINEERING                                   -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 🤖 Agentic AI Engineering
-
-> Diseño **sistemas de agentes** que planifican, delegan y verifican trabajo dentro del ciclo de desarrollo.
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 🧠 Agents & Models
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-111111?style=flat-square&logo=anthropic&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-6C63FF?style=flat-square&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75FF?style=flat-square&logo=googlegemini&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
-![Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-
-### 🔌 Integrations
-
-![MCP](https://img.shields.io/badge/MCP_Servers-00E5FF?style=flat-square&logoColor=black)
-![n8n](https://img.shields.io/badge/n8n-EA4B8B?style=flat-square&logo=n8n&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat-square&logo=linear&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-</td>
-<td valign="top" width="50%">
-
-### ⚙️ Capabilities
-
-| Skill | Descripción |
-| ------- | ------------- |
-| **Agent Orchestration** | Orquestadores que coordinan agentes con roles definidos |
-| **Sub-Agents** | Delegación de tareas con contexto aislado y verificación |
-| **MCP Integration** | Conexión de agentes a herramientas, docs y servicios vía MCP |
-| **Skills & Memory** | Skills reutilizables y memoria persistente entre sesiones |
-| **Spec-Driven Dev** | Specs → design → tasks → apply → verify |
-| **Multi-Model Strategy** | Modelo correcto por tarea: velocidad, razonamiento o costo |
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: EDUCATION & CERTIFICATIONS                               -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 🎓 Education & Certifications
-
-**Técnico en Programación de Software** — SENA · *Graduado*
-
-<details>
-<summary><b>📜 Ver certificaciones (15)</b></summary>
-
-<br/>
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-#### 🤖 IA & Desarrollo con IA
-
-| Certificación | Plataforma | Año |
-| --------------- | ----------- | ----- |
-| Claude Code in Action | Anthropic | 2025 |
-| Iniciación al Desarrollo con IA | Big School | 2026 |
-| Prompt Engineering | Platzi | 2025 |
-| Herramientas IA para Developers | Platzi | 2025 |
-| Tips y Trucos IA | Platzi | 2025 |
-| Domina la IA con Gemini | Santander Open Academy | 2025 |
-| Fundamentos ChatGPT | Platzi | 2025 |
-
-</td>
-<td valign="top" width="50%">
-
-#### 💻 Desarrollo & Programación
-
-| Certificación | Plataforma | Año |
-| --------------- | ----------- | ----- |
-| JavaScript v9 (Alg. & Data Structures) | FreeCodeCamp | 2026 |
-| Fundamentos de Node.js | Platzi | 2025 |
-| React.js | Platzi | 2025 |
-| Introducción a MongoDB | Platzi | 2025 |
-| Fundamentos de JavaScript | Platzi | 2025 |
-| Fundamentos de CSS | Platzi | 2025 |
-| HTML | Platzi | 2025 |
-| Git y GitHub | Platzi | 2025 |
-
-</td>
-</tr>
-</table>
-
-</details>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: FEATURED PROJECT                                         -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 🏗️ Featured Project
-
-<table>
-<tr>
-<td>
-
-### 🅿️ Backend Parking Project
-
-**API REST para la gestión integral de un parqueadero.**
-
-```
-├── Usuarios (CRUD completo)
-├── Vehículos y celdas de estacionamiento
-├── Registro de accesos y salidas
-├── Sistema de incidencias
-└── Generación de reportes
-```
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-
-[![Repo](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/4DR14N-DEV/backend-parking-project)
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: ROADMAP                                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 🎯 Roadmap
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 🔄 Learning Now
-
-- **Storybook** — sistemas de componentes
-- **TypeScript** — tipado en proyectos Node.js
-- **Docker** — contenerización de servicios
-- **CI/CD** — automatización de despliegues
-
-</td>
-<td valign="top" width="50%">
-
-### 🚀 Next Goals
-
-- Profundizar en desarrollo backend con **Drupal** y **PHP**
-- Proyecto fullstack (React + Node)
-- Contribuciones Open Source
-- Arquitectura de software
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: GITHUB STATS                                             -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats-psi-eight-98.vercel.app/api?username=4DR14N-DEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-&nbsp;
-<img height="165" src="https://github-readme-stats-psi-eight-98.vercel.app/api/top-langs/?username=4DR14N-DEV&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-
-<img src="https://streak-stats.demolab.com/?user=4DR14N-DEV&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/path-es-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/path-es-light-narrow.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/path-es-dark-wide.webp">
+  <img src="assets/path-es-light-wide.webp" alt="Recorrido. Agosto de 2025: mi primer repositorio. Abril de 2026: proyecto de grado en el SENA. Noviembre de 2026: mi primer sistema en producción, con clientes reales. Hoy: Drupal y PHP en e-BFactory, y productos propios. Sigue: RAG a medida." width="100%">
 </picture>
 
-</div>
+## Experience
 
----
+### Junior Developer en [e-BFactory](https://ebfactory.com/)
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- SECCIÓN: CONTACT                                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
+- Desarrollo y mantenimiento de sitios en **Drupal** con **PHP**, de la configuración al contenido.
+- Configuración versionada en **YAML** y despliegue de cambios con **Drush**.
+- Entornos locales con **DDEV** y **Fin** (Docksal).
+- Componentes de interfaz aislados y reutilizables en **Storybook**.
 
-## 📬 Contact
+### Productos propios y para clientes
 
-<div align="center">
+| Proyecto | Qué resuelve |
+| --- | --- |
+| [**Caro Restrepo Nails**](https://caro-restrepo-nails.netlify.app)<br><sub>En producción</sub> | La agenda del spa vivía en papel. Ahora las clientas reservan desde el celular y Caro maneja todo desde su propio panel.<br><sub>TypeScript, Astro, React, Express, Drizzle, PostgreSQL</sub> |
+| **La Tienda de los Retazos**<br><sub>En uso</sub> | Cada factura de proveedor se copiaba a mano en tres hojas de cálculo. Ahora un proceso las lee del correo y las registra dos veces al día.<br><sub>JavaScript, Google Apps Script, Gmail, Google Sheets</sub> |
+| [**Santi Watches**](https://santi-watches.vercel.app)<br><sub>Demo en línea</sub> | Vitrina de relojes de alta gama con panel de administración, sesión segura y 40 pruebas automáticas.<br><sub>JavaScript, GSAP, Node.js, Express, SQLite</sub> |
+| [**Parking Lot**](https://github.com/4DR14N-DEV/backend-parking-project)<br><sub>Proyecto de grado</sub> | Ingresos, celdas e incidencias de un parqueadero, con tres roles, diez reportes y pico y placa.<br><sub>Node.js, Express, MySQL, Swagger, Jest</sub> |
 
-Abierto a conversar sobre backend, Drupal e ingeniería agéntica.
+## Tech Stack
 
-📧 **<adrianrpo23@gmail.com>** · 📱 **+57 350 365 0525** · 📍 **Medellín, Colombia**
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-es-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/stack-es-light-narrow.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-es-dark-wide.webp">
+  <img src="assets/stack-es-light-wide.webp" alt="Herramientas: PHP, Drupal, Drush, DDEV, Node.js, Express, Swagger, Apps Script; TypeScript, JavaScript, React, Astro, Tailwind CSS, GSAP, Three.js, Storybook; PostgreSQL, MySQL, SQLite, MongoDB, Drizzle, Google Sheets; Git, GitHub Actions, Docker, Linux, Vitest, Jest, Postman, Cloudflare." width="100%">
+</picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrian-yesid-restrepo-8b9725382/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573503650525)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adrianrpo23@gmail.com)
+## Agentic AI Engineering
 
-<br/>
+Dirijo un equipo de agentes de IA que explora, construye y comprueba. **Yo pongo el criterio y la máquina, la velocidad.**
 
-<img src="https://komarev.com/ghpvc/?username=4DR14N-DEV&color=00E5FF&style=flat-square&label=Profile+Views" alt="profile views" />
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agents-es-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/agents-es-light-narrow.webp">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/agents-es-dark-wide-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/agents-es-light-wide-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agents-es-dark-wide.webp">
+  <img src="assets/agents-es-light-wide.webp" alt="Cómo trabaja el equipo: una especificación llega al orquestador, que reparte tareas pequeñas entre agentes que exploran, construyen y comprueban. Después hay una revisión de riesgo, resiliencia, legibilidad y confiabilidad, y al final, mi aprobación. Todo sobre una memoria persistente y un arnés de permisos y pruebas." width="100%">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,45:0A4B5C,100:0D1117&height=110&section=footer" alt="footer" width="100%" />
+- **Método:** Organic Driven Development (ODD). Cada tarea nace de una especificación y se cierra con evidencia.
+- **Herramientas:** Claude Code, Gentle AI, Engram para la memoria, servidores MCP y skills reutilizables.
+- **En la práctica:** así está hecho [adrianrestrepo.com](https://adrianrestrepo.com), con más de 250 pruebas automáticas que corren en cada cambio antes de publicarlo.
 
-</div>
+## Education & Certifications
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/courses-es-dark-narrow.webp">
+  <source media="(max-width: 600px)" srcset="assets/courses-es-light-narrow.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/courses-es-dark-wide.webp">
+  <img src="assets/courses-es-light-wide.webp" alt="Técnico en Programación de Software, SENA, graduado. Certificaciones: Claude Code in Action (Anthropic, 2025); Iniciación al Desarrollo con IA (BIG school, 2026); Prompt Engineering, Herramientas de IA para Developers, Fundamentos de ChatGPT, Tips y Trucos de IA (Platzi, 2025); Domina la IA con Gemini (Santander Open Academy, 2025); JavaScript Algorithms and Data Structures (freeCodeCamp, 2026); Fundamentos de Node.js, React.js, Introducción a MongoDB, Fundamentos de JavaScript, Fundamentos de CSS, HTML, Git y GitHub (Platzi, 2025)." width="100%">
+</picture>
+
+
+## GitHub Stats
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-psi-eight-98.vercel.app/api?username=4DR14N-DEV&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;card_width=330&amp;locale=es&amp;custom_title=Actividad%20en%20GitHub&amp;bg_color=0f1326&amp;title_color=cfa8ff&amp;icon_color=8ea2ff&amp;text_color=f4efe6&amp;border_color=2b3358&amp;border_radius=14"><img src="https://github-readme-stats-psi-eight-98.vercel.app/api?username=4DR14N-DEV&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;card_width=330&amp;locale=es&amp;custom_title=Actividad%20en%20GitHub&amp;bg_color=dbe6f7&amp;title_color=43109c&amp;icon_color=23479e&amp;text_color=10183a&amp;border_color=a9c0e4&amp;border_radius=14" alt="Actividad de Adrian en GitHub" height="170"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-psi-eight-98.vercel.app/api/top-langs/?username=4DR14N-DEV&amp;layout=compact&amp;langs_count=6&amp;custom_title=Lenguajes%20que%20m%C3%A1s%20uso&amp;bg_color=0f1326&amp;title_color=cfa8ff&amp;icon_color=8ea2ff&amp;text_color=f4efe6&amp;border_color=2b3358&amp;border_radius=14"><img src="https://github-readme-stats-psi-eight-98.vercel.app/api/top-langs/?username=4DR14N-DEV&amp;layout=compact&amp;langs_count=6&amp;custom_title=Lenguajes%20que%20m%C3%A1s%20uso&amp;bg_color=dbe6f7&amp;title_color=43109c&amp;icon_color=23479e&amp;text_color=10183a&amp;border_color=a9c0e4&amp;border_radius=14" alt="Lenguajes que más usa Adrian" height="170"></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=4DR14N-DEV&amp;locale=es&amp;border_radius=14&amp;background=0f1326&amp;border=2b3358&amp;stroke=2b3358&amp;ring=cfa8ff&amp;fire=cfa8ff&amp;currStreakLabel=cfa8ff&amp;currStreakNum=f4efe6&amp;sideNums=f4efe6&amp;sideLabels=f4efe6&amp;dates=a9b0c9"><img src="https://streak-stats.demolab.com/?user=4DR14N-DEV&amp;locale=es&amp;border_radius=14&amp;background=dbe6f7&amp;border=a9c0e4&amp;stroke=a9c0e4&amp;ring=43109c&amp;fire=43109c&amp;currStreakLabel=43109c&amp;currStreakNum=10183a&amp;sideNums=10183a&amp;sideLabels=10183a&amp;dates=47527a" alt="Racha de contribuciones" width="660"></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake-dark.svg"><img src="https://raw.githubusercontent.com/4DR14N-DEV/4DR14N-DEV/output/github-contribution-snake.svg" alt="Una serpiente recorre el calendario de contribuciones" width="100%"></picture>
+</p>
+
+## Hablemos
+
+Cuénteme qué le quita tiempo o qué quiere construir. Del otro lado hay una persona: le respondo yo.
+
+<p align="center">
+  <a href="https://wa.me/573503650525"><img src="assets/button-whatsapp.png" alt="WhatsApp" height="40"></a>
+  <a href="mailto:adrianrpo23@gmail.com"><img src="assets/button-gmail.png" alt="Gmail" height="40"></a>
+  <a href="https://adrianrestrepo.com"><img src="assets/button-site.png" alt="adrianrestrepo.com" height="40"></a>
+</p>
