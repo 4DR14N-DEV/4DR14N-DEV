@@ -22,7 +22,7 @@
 
 ## About Me
 
-I am **Adrian Restrepo**, a Software Developer in Medellín, Colombia. I design, build and take to production **custom software**, from the first meeting to the system in use. **Drupal and PHP** are my day to day at [e-BFactory](https://ebfactory.com/); on my own I create products with **TypeScript** and **Node.js**, and lead a team of **AI agents** under my judgment.
+I am **Adrian Restrepo**, a Software Developer. I design, build and take to production **custom software**, from the first meeting to the system in use. **Drupal and PHP** are my day to day at [e-BFactory](https://ebfactory.com/); on my own I create products with **TypeScript** and **Node.js**, and lead a team of **AI agents** under my judgment.
 
 ```yaml
 adrian:
@@ -38,7 +38,7 @@ adrian:
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/path-en-dark-narrow.webp">
   <source media="(max-width: 600px)" srcset="assets/path-en-light-narrow.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/path-en-dark-wide.webp">
-  <img src="assets/path-en-light-wide.webp" alt="The path. August 2025: my first repository. April 2026: degree project at SENA, in a team. November 2026: my first system in production, with real clients. Today: Drupal and PHP at e-BFactory, and products of my own. Next: custom RAG." width="100%">
+  <img src="assets/path-en-light-wide.webp" alt="The path. August 2025: my first repository. April 2026: degree project at SENA. November 2026: my first system in production, with real clients. Today: Drupal and PHP at e-BFactory, and products of my own. Next: custom RAG." width="100%">
 </picture>
 
 ## Experience
@@ -70,7 +70,7 @@ adrian:
 
 ## Agentic AI Engineering
 
-I lead a team of AI agents that explores, builds and verifies. **I bring the judgment; the machine, the speed.** Nothing is published without my approval.
+I lead a team of AI agents that explores, builds and verifies. **I bring the judgment and the machine brings the speed.**
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agents-en-dark-narrow.webp">
@@ -81,7 +81,7 @@ I lead a team of AI agents that explores, builds and verifies. **I bring the jud
   <img src="assets/agents-en-light-wide.webp" alt="How the team works: a specification reaches the orchestrator, which hands out small tasks to agents that explore, build and verify. Then there is a review of risk, resilience, readability and reliability, and at the end, my approval. All of it over a persistent memory and a harness of permissions and tests." width="100%">
 </picture>
 
-- **Method:** Organic Driven Development (ODD). Every task starts from a specification and closes with evidence, not with a "done".
+- **Method:** Organic Driven Development (ODD). Every task starts from a specification and closes with evidence.
 - **Tools:** Claude Code, Gentle AI, Engram for the memory, MCP servers and reusable skills.
 - **In practice:** this is how [adrianrestrepo.com](https://adrianrestrepo.com/en/) is made, with more than 250 automated tests that run on every change before it is published.
 
@@ -93,8 +93,6 @@ I lead a team of AI agents that explores, builds and verifies. **I bring the jud
   <source media="(prefers-color-scheme: dark)" srcset="assets/courses-en-dark-wide.webp">
   <img src="assets/courses-en-light-wide.webp" alt="Software Programming Technician, SENA (Colombia), graduate. Certifications: Claude Code in Action (Anthropic, 2025); Iniciación al Desarrollo con IA (BIG school, 2026); Prompt Engineering, Herramientas de IA para Developers, Fundamentos de ChatGPT, Tips y Trucos de IA (Platzi, 2025); Domina la IA con Gemini (Santander Open Academy, 2025); JavaScript Algorithms and Data Structures (freeCodeCamp, 2026); Fundamentos de Node.js, React.js, Introducción a MongoDB, Fundamentos de JavaScript, Fundamentos de CSS, HTML, Git y GitHub (Platzi, 2025)." width="100%">
 </picture>
-
-There are about 30 in all. These are the ones I have uploaded; the rest are on their way.
 
 ## GitHub Stats
 
