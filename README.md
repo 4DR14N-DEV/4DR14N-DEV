@@ -22,7 +22,7 @@
 
 ## About Me
 
-Soy **Adrian Restrepo**, Software Developer en Medellín, Colombia. Diseño, construyo y pongo en producción **software a medida**, de la primera reunión al sistema en uso. **Drupal y PHP** son mi día a día en [e-BFactory](https://ebfactory.com/); por mi cuenta creo productos con **TypeScript** y **Node.js**, y dirijo un equipo de **agentes de IA** bajo mi criterio.
+Soy **Adrian Restrepo**, Software Developer. Diseño, construyo y pongo en producción **software a medida**, de la primera reunión al sistema en uso. **Drupal y PHP** son mi día a día en [e-BFactory](https://ebfactory.com/); por mi cuenta creo productos con **TypeScript** y **Node.js**, y dirijo un equipo de **agentes de IA** bajo mi criterio.
 
 ```yaml
 adrian:
@@ -38,7 +38,7 @@ adrian:
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/path-es-dark-narrow.webp">
   <source media="(max-width: 600px)" srcset="assets/path-es-light-narrow.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/path-es-dark-wide.webp">
-  <img src="assets/path-es-light-wide.webp" alt="Recorrido. Agosto de 2025: mi primer repositorio. Abril de 2026: proyecto de grado en el SENA, en equipo. Noviembre de 2026: mi primer sistema en producción, con clientes reales. Hoy: Drupal y PHP en e-BFactory, y productos propios. Sigue: RAG a medida." width="100%">
+  <img src="assets/path-es-light-wide.webp" alt="Recorrido. Agosto de 2025: mi primer repositorio. Abril de 2026: proyecto de grado en el SENA. Noviembre de 2026: mi primer sistema en producción, con clientes reales. Hoy: Drupal y PHP en e-BFactory, y productos propios. Sigue: RAG a medida." width="100%">
 </picture>
 
 ## Experience
@@ -70,7 +70,7 @@ adrian:
 
 ## Agentic AI Engineering
 
-Dirijo un equipo de agentes de IA que explora, construye y comprueba. **Yo pongo el criterio; la máquina, la velocidad.** Nada se publica sin mi aprobación.
+Dirijo un equipo de agentes de IA que explora, construye y comprueba. **Yo pongo el criterio y la máquina, la velocidad.**
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/agents-es-dark-narrow.webp">
@@ -81,7 +81,7 @@ Dirijo un equipo de agentes de IA que explora, construye y comprueba. **Yo pongo
   <img src="assets/agents-es-light-wide.webp" alt="Cómo trabaja el equipo: una especificación llega al orquestador, que reparte tareas pequeñas entre agentes que exploran, construyen y comprueban. Después hay una revisión de riesgo, resiliencia, legibilidad y confiabilidad, y al final, mi aprobación. Todo sobre una memoria persistente y un arnés de permisos y pruebas." width="100%">
 </picture>
 
-- **Método:** Organic Driven Development (ODD). Cada tarea nace de una especificación y se cierra con evidencia, no con un "listo".
+- **Método:** Organic Driven Development (ODD). Cada tarea nace de una especificación y se cierra con evidencia.
 - **Herramientas:** Claude Code, Gentle AI, Engram para la memoria, servidores MCP y skills reutilizables.
 - **En la práctica:** así está hecho [adrianrestrepo.com](https://adrianrestrepo.com), con más de 250 pruebas automáticas que corren en cada cambio antes de publicarlo.
 
@@ -94,7 +94,6 @@ Dirijo un equipo de agentes de IA que explora, construye y comprueba. **Yo pongo
   <img src="assets/courses-es-light-wide.webp" alt="Técnico en Programación de Software, SENA, graduado. Certificaciones: Claude Code in Action (Anthropic, 2025); Iniciación al Desarrollo con IA (BIG school, 2026); Prompt Engineering, Herramientas de IA para Developers, Fundamentos de ChatGPT, Tips y Trucos de IA (Platzi, 2025); Domina la IA con Gemini (Santander Open Academy, 2025); JavaScript Algorithms and Data Structures (freeCodeCamp, 2026); Fundamentos de Node.js, React.js, Introducción a MongoDB, Fundamentos de JavaScript, Fundamentos de CSS, HTML, Git y GitHub (Platzi, 2025)." width="100%">
 </picture>
 
-Son cerca de 30 en total. Estas son las que ya subí; el resto va en camino.
 
 ## GitHub Stats
 
